@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Task Manager</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Task Manager</h1>
+
+    <!-- Add / Update Task Form -->
+    <form id="taskForm">
+      <input
+        type="text"
+        id="title"
+        placeholder="Task title"
+        required
+      />
+
+      <textarea
+      id="description"
+      placeholder="Add a short description (optional)"
+    ></textarea>
+    
+
+      <select id="status">
+        <option value="Pending">Pending</option>
+        <option value="Completed">Completed</option>
+      </select>
+
+      <button type="submit">Add Task</button>
+    </form>
+
+    <!-- Filter (BONUS FEATURE) -->
+    <select id="filter" onchange="loadTasks()">
+      <option value="All">All Tasks</option>
+      <option value="Pending">Pending</option>
+      <option value="Completed">Completed</option>
+    </select>
+
+    <!-- Task List -->
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
